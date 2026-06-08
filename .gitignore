@@ -99,9 +99,9 @@ venv.bak/
 *.swo
 *~
 
-# Data and plots
-*.png
-*.pdf
+# Data and plots (except in outputs/)
+/*.png
+/*.pdf
+/*.csv
+/*.pkl
 data/
-*.csv
-*.pkl

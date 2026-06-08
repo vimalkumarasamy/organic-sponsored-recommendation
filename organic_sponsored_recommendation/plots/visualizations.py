@@ -28,6 +28,9 @@ def plot_feature_distributions(df, mode='feed', figsize=(14, 8)):
 
     features = [f for f in features if f in df.columns]
 
+    # Limit to 6 features max
+    features = features[:6]
+
     fig, axes = plt.subplots(2, 3, figsize=figsize)
     axes = axes.flatten()
 

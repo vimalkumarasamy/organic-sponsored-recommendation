@@ -27,7 +27,8 @@ class CrossNetwork:
 
     def __init__(self, input_dim, n_layers=2, seed=0):
         rng = np.random.default_rng(seed)
-        self.W = [rng.normal(0, 0.01, (input_dim, input_dim)) for _ in range(n_layers)]
+        scale = np.sqrt(2.0 / input_dim)
+        self.W = [rng.normal(0, scale, (input_dim, input_dim)) * 0.01 for _ in range(n_layers)]
         self.b = [np.zeros(input_dim) for _ in range(n_layers)]
         self.n_layers = n_layers
         self.input_dim = input_dim
